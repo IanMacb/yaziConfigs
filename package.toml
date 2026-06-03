@@ -13,5 +13,10 @@ use = "boydaihungst/gvfs"
 rev = "3abc0a2"
 hash = "eed89e75671723c8f9390a2862af0e4e"
 
+[[plugin.deps]]
+use = "yazi-rs/plugins:toggle-pane"
+rev = "c2c16c8"
+hash = "9c7987da2d2a2120dac33abb64132004"
+
 [flavor]
 deps = []
